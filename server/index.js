@@ -283,3 +283,4 @@ app.get('/api/audit', async (req,res) => {
 });
 
 app.listen(PORT,()=>console.log(`LedgerMind AP server running on http://localhost:${PORT}`));
+app.use(express.static(path.join(__dirname, '..', 'dist')));
