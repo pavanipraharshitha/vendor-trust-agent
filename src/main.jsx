@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import './styles.css';
 
-const API = 'http://localhost:8787/api';
+const API = import.meta.env.DEV ? 'http://localhost:8787/api' : '/api';
 
 function money(n) {
   return new Intl.NumberFormat('en-IN', {
